@@ -1,0 +1,8 @@
+# Core QR code generation library + Pillow image backend
+qrcode[pil]>=7.4
+
+# Image processing — used in tests to verify saved PNG files
+Pillow>=10.0
+
+# Test runner
+pytest>=7.4
