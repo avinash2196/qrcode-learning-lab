@@ -172,3 +172,8 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Generated QR code images (runtime output — not source files)
+*.png
+*.jpg
+*.jpeg
